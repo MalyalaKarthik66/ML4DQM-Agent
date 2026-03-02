@@ -1,0 +1,23 @@
+2026-03-02 19:10:06 - DQMAgent - INFO - DQM Agent initialized on device: cpu
+2026-03-02 19:10:06 - DQMAgent - INFO - Starting DQM Agent training with 100 reference samples
+2026-03-02 19:10:06 - DQMAgent - INFO - Training autoencoder on reference data
+2026-03-02 19:10:06 - DQMAgent - INFO - Autoencoder training complete. Final loss: 0.000281
+2026-03-02 19:10:06 - DQMAgent - INFO - Establishing reference distribution for drift detection
+2026-03-02 19:10:06 - DQMAgent - INFO - Reference distribution set
+2026-03-02 19:10:06 - DQMAgent - INFO - DQM Agent training complete. Metrics: {'final_reconstruction_loss': 0.000280577085504774, 'mean_reconstruction_error': 0.00028034576098434627, 'reference_samples': 100}
+2026-03-02 19:10:06 - DQMAgent - INFO - Starting analysis of 10 detector samples
+2026-03-02 19:10:06 - DQMAgent - INFO - Computing anomaly scores via autoencoder
+2026-03-02 19:10:06 - DQMAgent - INFO - Anomaly detection complete. Mean score: 0.0000, Max: 0.0000
+2026-03-02 19:10:06 - DQMAgent - INFO - Detecting distribution drift via KL divergence
+2026-03-02 19:10:06 - DQMAgent - INFO - Drift detection complete. Drift score: 0.1876, Has drift: False
+2026-03-02 19:10:06 - DQMAgent - INFO - Sample 0: Status=GOOD_DATA, Anomaly=0.0000, Drift=0.0563, Combined=0.0225, Confidence=92.50%, Affected_channels=[]
+2026-03-02 19:10:06 - DQMAgent - INFO - Sample 1: Status=GOOD_DATA, Anomaly=0.0000, Drift=0.0563, Combined=0.0225, Confidence=92.50%, Affected_channels=[]
+2026-03-02 19:10:06 - DQMAgent - INFO - Sample 2: Status=GOOD_DATA, Anomaly=0.0000, Drift=0.0563, Combined=0.0225, Confidence=92.50%, Affected_channels=[]
+2026-03-02 19:10:06 - DQMAgent - INFO - Sample 3: Status=GOOD_DATA, Anomaly=0.0000, Drift=0.0563, Combined=0.0225, Confidence=92.50%, Affected_channels=[]
+2026-03-02 19:10:06 - DQMAgent - INFO - Sample 4: Status=GOOD_DATA, Anomaly=0.0000, Drift=0.0563, Combined=0.0225, Confidence=92.50%, Affected_channels=[]
+2026-03-02 19:10:06 - DQMAgent - INFO - Sample 5: Status=GOOD_DATA, Anomaly=0.0000, Drift=0.0563, Combined=0.0225, Confidence=92.50%, Affected_channels=[1]
+2026-03-02 19:10:06 - DQMAgent - INFO - Sample 6: Status=GOOD_DATA, Anomaly=0.0000, Drift=0.0563, Combined=0.0225, Confidence=92.50%, Affected_channels=[0]
+2026-03-02 19:10:06 - DQMAgent - INFO - Sample 7: Status=GOOD_DATA, Anomaly=0.0000, Drift=0.0563, Combined=0.0225, Confidence=92.50%, Affected_channels=[]
+2026-03-02 19:10:06 - DQMAgent - INFO - Sample 8: Status=GOOD_DATA, Anomaly=0.0000, Drift=0.0563, Combined=0.0225, Confidence=92.50%, Affected_channels=[]
+2026-03-02 19:10:06 - DQMAgent - INFO - Sample 9: Status=GOOD_DATA, Anomaly=0.0000, Drift=0.0563, Combined=0.0225, Confidence=92.50%, Affected_channels=[]
+2026-03-02 19:10:06 - DQMAgent - INFO - Analysis complete. Results: Good=10 (100.0%), Bad=0 (0.0%), Uncertain=0 (0.0%)
